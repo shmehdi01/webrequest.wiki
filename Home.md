@@ -50,14 +50,14 @@ How to use ?
       }
 
       @override
-      public void onResponse(String response, String url, int statusCode){
+      public void onResponse(String response, String url){
 
            //add your code
 
       }
 
       @override
-      public void onErrorResponse(VolleyError error, String url, int statusCode){
+      public void onErrorResponse(VolleyError error, String url){
 
            //add your code
 
